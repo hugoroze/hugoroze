@@ -18,7 +18,7 @@ I focus on **machine learning** and **cybersecurity**, with a particular interes
 ## Technical focus
 
 - **Languages:** Python, C, Java, SQL
-- **Domains:** Cybersecurity, Network Intrusion Detection, Machine Learning, Computer Networks, Linux, Search Algorithms / Game AI
+- **Domains:** Cybersecurity, Network Intrusion Detection, Machine Learning, Computer Networks, Linux
 
 ## Spoken languages
 

@@ -9,10 +9,10 @@ I focus on **machine learning** and **cybersecurity**, with a particular interes
 
 ## Experience & education
 
+- **Engineering Degree — Computer Science & Cybersecurity** · INSA Hauts-de-France · *2024 – 2027* *(integrated prep: 2022 – 2024)*
 - **Machine Learning & Cybersecurity Research Intern** · UFU (Uberlândia, Brazil) · *Sep 2025 – Jan 2026*  
   Investigated feature importance across cyberattack types in Network Intrusion Detection Systems (NIDS) and wrote a research paper in English.
 - **Academic Exchange — Informatics & Information Systems** · ITS (Surabaya, Indonesia) · *Aug – Dec 2026*
-- **Engineering Degree — Computer Science & Cybersecurity** · INSA Hauts-de-France · *2024 – 2027* *(integrated prep: 2022 – 2024)*
 - **Machine Learning (Distance Courses)** · Dublin City University (ECIU) · *Jan – Jun 2025*
 
 ## Technical focus
